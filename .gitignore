@@ -1,0 +1,14 @@
+# Python garbage
+__pycache__/
+*.py[cod]
+venv/
+
+# Environment Variables (Secrets) 
+.env
+
+# Node modules (Frontend garbage)
+frontend/node_modules/
+frontend/dist/
+
+# System files
+.DS_Store
